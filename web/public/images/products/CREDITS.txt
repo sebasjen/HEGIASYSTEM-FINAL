@@ -1,0 +1,90 @@
+Creditos y licencias de fotografias de productos
+
+Las imagenes se guardan localmente para no depender de servidores externos.
+Las imagenes JPEG se recortaron al centro y se redimensionaron a 360 x 360 px.
+Los archivos WebP se conservaron tal como se descargaron.
+
+HEG-001 - Cements bags
+Autor: Ekeleme Ijeoma. Licencia: CC0.
+Fuente: https://commons.wikimedia.org/wiki/File:Cements_bags.jpg
+
+HEG-002 - Brick photograph
+Licencia: CC0.
+Fuente: https://live.staticflickr.com/6092/6343986537_9c325a7426_b.jpg
+
+HEG-003 - Electrical drill tool
+Licencia: CC0.
+Fuente: https://www.rawpixel.com/image/6031357/photo-image-public-domain-technology-construction
+
+HEG-004 - Cable wires
+Autor: Gausanchennai. Licencia: CC BY-SA 4.0.
+Fuente: https://commons.wikimedia.org/wiki/File:Cable_wires.jpg
+
+HEG-005 - Canon macro hammer green
+Autor: B137. Licencia: CC0.
+Fuente: https://commons.wikimedia.org/wiki/File:Canon_macro_hammer_green.jpg
+
+HEG-006 - Pile of fine sand at Brastad Arena 1
+Autor: W. Carter. Licencia: CC BY-SA 4.0.
+Fuente: https://commons.wikimedia.org/wiki/File:Pile_of_fine_sand_at_Brastad_Arena_1.jpg
+
+HEG-007 - Reinforcing bars
+Licencia: CC0.
+Fuente: https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL2ZyaXJvbl9yb2RzX3JlaW5mb3JjaW5nX2JhcnNfMi1pbWFnZS1reWJiYXR4aC5qcGc.jpg
+
+HEG-008 - PVC pipe
+Licencia: CC0.
+Fuente: https://cdn.stocksnap.io/img-thumbs/960w/J7GDUQ3PHC.jpg
+
+HEG-009 - Paint bucket and brush
+Autor: Ionenlaser. Licencia: CC0.
+Fuente: https://commons.wikimedia.org/wiki/File:Paint_bucket_and_brush.jpg
+
+HEG-010 - Alicates universales
+Autor: MdeVicente. Licencia: CC0.
+Fuente: https://commons.wikimedia.org/wiki/File:Alicates_universales.png
+
+HEG-011 - 2023 Wkrętak elektryczny Xiaomi
+Autor: Jacek Halicki. Licencia: CC BY-SA 4.0.
+Fuente: https://commons.wikimedia.org/wiki/File:2023_Wkr%C4%99tak_elektryczny_Xiaomi.jpg
+
+HEG-012 - Adjustable wrench
+Autor: Fructibus. Licencia: CC0.
+Fuente: https://commons.wikimedia.org/wiki/File:Adjustable_wrench,_20_x_2.5_cm_(cropped).jpg
+
+HEG-013 - Winkelschleifer Trennscheibe Metall
+Autor: Ralf Pfeifer. Licencia: CC BY-SA 4.0.
+Fuente: https://commons.wikimedia.org/wiki/File:Winkelschleifer_Trennscheibe_Metall.jpg
+
+HEG-014 - Sechskantschrauben
+Autor: Dietmar Rabich. Licencia: CC BY-SA 4.0.
+Fuente: https://commons.wikimedia.org/wiki/File:Sechskantschrauben_--_2020_--_3985-8.jpg
+
+HEG-015 - Nails for nailer
+Autor: Grzegorz W. Tężycki. Licencia: CC BY-SA 4.0.
+Fuente: https://commons.wikimedia.org/wiki/File:Nails-for-nailer.jpg
+
+HEG-016 - Blue wall light switch
+Licencia: CC0.
+Fuente: https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL3B4MTA2OTcwNi1pbWFnZS1rd3Z3ZHk5dy5qcGc.jpg
+
+HEG-017 - Electrical outlet with label
+Licencia: CC0.
+Fuente: https://commons.wikimedia.org/wiki/File:Electrical_outlet_with_label.jpg
+
+HEG-018 - Electrical tape black
+Autor: Jonas Bergsten. Licencia: Dominio publico.
+Fuente: https://commons.wikimedia.org/wiki/File:Electrical-tape_black.jpg
+
+HEG-019 - Silicone sealant
+Autor: Emilian Robert Vicol. Licencia: CC BY 2.0.
+Fuente: https://commons.wikimedia.org/wiki/File:Silicone-Sealant-1001U_13525-480x360_(4999891587).jpg
+
+HEG-020 - HardHat
+Autor: DaSovietPotato. Licencia: CC0.
+Fuente: https://commons.wikimedia.org/wiki/File:HardHat.jpg
+
+Las obras bajo CC BY-SA 4.0 se comparten bajo la misma licencia:
+https://creativecommons.org/licenses/by-sa/4.0/
+HEG-019 conserva CC BY 2.0: https://creativecommons.org/licenses/by/2.0/
+Las demas imagenes conservan la licencia indicada en cada fuente.
